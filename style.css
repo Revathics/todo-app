@@ -1,0 +1,142 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+
+  background:#f4f4f4;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  min-height:100vh;
+}
+
+.container{
+  width:90%;
+  max-width:500px;
+
+  background:white;
+
+  padding:2rem;
+
+  border-radius:12px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:1.5rem;
+}
+
+.todo-input{
+  display:flex;
+  gap:10px;
+}
+
+.todo-input input{
+  flex:1;
+
+  padding:10px;
+
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+.todo-input button{
+  padding:10px 20px;
+
+  border:none;
+
+  background:#4f46e5;
+  color:white;
+
+  border-radius:8px;
+
+  cursor:pointer;
+}
+
+.filters{
+  margin-top:20px;
+
+  display:flex;
+  justify-content:center;
+
+  gap:10px;
+}
+
+.filter-btn{
+  padding:8px 16px;
+
+  border:none;
+
+  background:#ddd;
+
+  border-radius:8px;
+
+  cursor:pointer;
+}
+
+.filter-btn.active{
+  background:#4f46e5;
+  color:white;
+}
+
+#taskList{
+  list-style:none;
+  margin-top:20px;
+}
+
+.task-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:12px;
+
+  background:#f9f9f9;
+
+  margin-bottom:10px;
+
+  border-radius:8px;
+}
+
+.task-item.completed span{
+  text-decoration:line-through;
+  color:gray;
+}
+
+.task-buttons{
+  display:flex;
+  gap:10px;
+}
+
+.complete-btn{
+  background:green;
+  color:white;
+}
+
+.edit-btn{
+  background:orange;
+  color:white;
+}
+
+.delete-btn{
+  background:red;
+  color:white;
+}
+
+.task-buttons button{
+  border:none;
+
+  padding:6px 10px;
+
+  border-radius:6px;
+
+  cursor:pointer;
+}
